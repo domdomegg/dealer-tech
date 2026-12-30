@@ -7,7 +7,7 @@ custom:
 
 provider:
   name: aws
-  runtime: nodejs24.x
+  runtime: nodejs26.x
   stage: ${opt:stage, 'dev'}
   memorySize: 128
   region: ${self:custom.env-default.REGION, self:custom.env-stage.REGION, 'eu-west-1'}
